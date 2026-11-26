@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ياءات الإضافة عند ابن كثير</title>
+<meta name="description" content="مواضع ياءات الإضافة التي يخالف فيها ابن كثير المكي (قنبل والبزي) رواية حفص، مع شاهد الشاطبية لكل موضع.">
+<style>
+:root{
+  --bg:#faf8f3; --card:#ffffff; --fg:#1f2430; --muted:#5d6475; --line:#e3ded2;
+  --accent:#0f6b5c; --accent-bg:#e4f3ef; --open:#0f6b5c; --sukun:#a3361f; --warn-bg:#fff4dc; --warn-line:#e2b85a;
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#14171d; --card:#1c2029; --fg:#e8e6df; --muted:#9aa1b2; --line:#2e3441;
+    --accent:#4fc3ad; --accent-bg:#17302b; --open:#4fc3ad; --sukun:#ff8b73; --warn-bg:#2d2615; --warn-line:#7a6320;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);
+  font-family:"Amiri","Traditional Arabic","Segoe UI","Noto Naskh Arabic",Tahoma,serif;
+  font-size:18px;line-height:1.85}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px 64px}
+header{padding:40px 0 18px}
+h1{margin:0 0 6px;font-size:30px;line-height:1.4;color:var(--accent)}
+.sub{color:var(--muted);font-size:16px;margin:0}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);
+  padding:10px 0;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+nav a{font-size:14px;text-decoration:none;color:var(--fg);border:1px solid var(--line);
+  border-radius:99px;padding:3px 12px;background:var(--card)}
+nav a:hover{border-color:var(--accent);color:var(--accent)}
+.search{margin:18px 0 6px}
+.search input{width:100%;font:inherit;font-size:16px;padding:10px 14px;border:1px solid var(--line);
+  border-radius:10px;background:var(--card);color:var(--fg)}
+.search input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin:8px 0 0}
+.legend b.o{color:var(--open)} .legend b.s{color:var(--sukun)}
+.note{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:12px;padding:14px 18px;margin:22px 0;font-size:16px}
+.note h3{margin:0 0 6px;font-size:17px}
+.note ul{margin:6px 0 0;padding-inline-start:20px}
+section{margin-top:40px;scroll-margin-top:64px}
+section h2{font-size:23px;margin:0 0 4px}
+.rule{color:var(--muted);font-size:15px;margin:0 0 12px}
+.rule q{color:var(--fg)}
+.tbl{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+.row{display:grid;grid-template-columns:1.5fr .8fr .8fr 1.6fr;gap:0;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row.head{background:var(--accent-bg);font-weight:700;font-size:14px;color:var(--accent)}
+.row>div{padding:10px 14px}
+.w small{display:block;color:var(--muted);font-size:13.5px;line-height:1.6}
+.o{color:var(--open);font-weight:700}
+.s{color:var(--sukun);font-weight:700}
+.v{font-size:17px}
+.tag{display:inline-block;font-size:12px;border:1px solid var(--warn-line);background:var(--warn-bg);
+  border-radius:99px;padding:0 8px;margin-inline-start:6px;vertical-align:middle;color:var(--fg)}
+.empty{display:none;color:var(--muted);text-align:center;padding:24px}
+footer{margin-top:48px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:14px}
+footer a{color:var(--accent)}
+.hidden{display:none!important}
+@media (max-width:700px){
+  body{font-size:17px}
+  h1{font-size:25px}
+  .row{grid-template-columns:1fr 1fr}
+  .row.head{display:none}
+  .row .w{grid-column:1/-1;border-bottom:1px dashed var(--line)}
+  .row .v{grid-column:1/-1;border-top:1px dashed var(--line)}
+  .row>div::before{content:attr(data-l);display:block;font-size:12px;color:var(--muted);font-weight:400}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>ياءات الإضافة عند ابن كثير المكي</h1>
+  <p class="sub">المواضع التي يخالف فيها ابن كثير (راوياه قنبل والبزي) رواية حفص عن عاصم، مع شاهد الشاطبية — من باب «مذاهبهم في ياءات الإضافة».</p>
+</header>
+
+<nav aria-label="الأقسام">
+  <a href="#s1">قبل همز قطع مفتوح</a>
+  <a href="#s2">قبل همز قطع مكسور</a>
+  <a href="#s4">همز وصل مع لام التعريف</a>
+  <a href="#s5">همز وصل منفرد</a>
+  <a href="#s6">ما بعده غير همز</a>
+  <a href="#notes">ملاحظات</a>
+</nav>
+
+<div class="search"><input id="q" type="search" placeholder="ابحث عن كلمة أو سورة…" aria-label="بحث"></div>
+<div class="legend"><span><b class="o">فتح</b> = فتح ياء الإضافة</span><span><b class="s">إسكان</b> = تسكينها</span><span>«البزي/قنبل» عند اختلاف راويي ابن كثير</span></div>
+
+<div class="note">
+  <h3>ما الذي في هذه الصفحة؟</h3>
+  تُعرض هنا المواضع التي <b>يختلف فيها ابن كثير عن حفص</b> فقط. وما يوافق فيه ابن كثير حفصًا لا يُعرض، إلا القائمة القصيرة في قسم «ملاحظات» ففيها ما يلزم لتطبيق قاعدة الفتح في القسم الأول تطبيقًا صحيحًا.
+</div>
+
+<!-- ============ 1 ============ -->
+<section id="s1">
+  <h2>١) قبل همز القطع المفتوح</h2>
+  <p class="rule">الأصل لابن كثير: الفتح (رمز «سما»). وحفص يسكّن. <q>فتسعون مع همز بفتح وتسعها … سما فتحها إلا مواضع هملا</q></p>
+  <div class="tbl">
+    <div class="row head"><div>الموضع</div><div>ابن كثير</div><div>حفص</div><div>الشاهد</div></div>
+
+    <div class="row"><div class="w" data-l="الموضع">كل ما لم يُستثنَ من التسعة والتسعين (وهو أربع وستون ياءً)، نحو: إني أعلم، إني أخاف، إني أراك<small>يُنظر في «ملاحظات» ما استثناه ابن كثير فأسكنه</small></div><div class="o" data-l="ابن كثير">فتح</div><div class="s" data-l="حفص">إسكان</div><div class="v" data-l="الشاهد">«سما فتحها إلا مواضع هملا»</div></div>
+
+    <div class="row"><div class="w" data-l="الموضع">ذروني أقتل موسى · ادعوني أستجب لكم (غافر)<br>فاذكروني أذكركم (البقرة)</div><div class="o" data-l="ابن كثير">فتح</div><div class="s" data-l="حفص">إسكان</div><div class="v" data-l="الشاهد">«ذروني وادعوني اذكروني فتحها / دواءٍ»</div></div>
+
+    <div class="row"><div class="w" data-l="الموضع">ليحزنني أن تذهبوا (يوسف) · أتعداني أن أخرج (الأحقاف)<br>حشرتني أعمى (طه) · تأمروني أعبد (الزمر)</div><div class="o" data-l="ابن كثير">فتح</div><div class="s" data-l="حفص">إسكان</div><div class="v" data-l="الشاهد">«ويحزنني حرميّهم تعدانني / حشرتني أعمى تأمروني وصلا»</div></div>
+
+    <div class="row"><div class="w" data-l="الموضع">أرهطي أعز عليكم (هود)<br>ما لي أدعوكم إلى النجاة (غافر)</div><div class="o" data-l="ابن كثير">فتح</div><div class="s" data-l="حفص">إسكان</div><div class="v" data-l="الشاهد">«أرهطي سما مولى وما لي سما لوى»</div></div>
+
+    <div class="row"><div class="w" data-l="الموضع">لعلي — ستة مواضع: يوسف، طه، المؤمنون، القصص (موضعان)، غافر</div><div class="o" data-l="ابن كثير">فتح</div><div class="s" data-l="حفص">إسكان</div><div class="v" data-l="الشاهد">«لعلّي سما كفؤا»</div></div>
+
+    <div class="row"><div class="w" data-l="الموضع">عندي أولم (القصص)</div><div class="o" data-l="ابن كثير">فتح وإسكان (وجهان)</div><div class="s" data-l="حفص">إسكان</div><div class="v" data-l="الشاهد">«وتحت النمل عندي حسنه إلى دره بالخلف وافق موهلا»</div></div>
+
+    <div class="row"><div class="w" data-l="الموضع">أوزعني أن أشكر (النمل، الأحقاف)<small>البزي وحده يخالف حفصًا، وقنبل يسكّن</small></div><div class="o" data-l="ابن كثير">البزي: فتح</div><div class="s" data-l="حفص">إسكان</div><div class="v" data-l="الشاهد">«وأوزعني معا جاد هطلا»</div></div>
+
+    <div class="row"><div class="w" data-l="الموضع">ولكني أراكم (هود، الأحقاف) · من تحتي أفلا تبصرون (الزخرف) · إني أراكم بخير (هود)<small>البزي وحده يخالف حفصًا، وقنبل يسكّن</small></div><div class="o" data-l="ابن كثير">البزي: فتح</div><div class="s" data-l="حفص">إسكان</div><div class="v" data-l="الشاهد">«وأربع إذ حمت هداها ولكني بها اثنان وكّلا / وتحتي وقل في هود إني أراكمو»</div></div>
+
+    <div class="row"><div class="w" data-l="الموضع">فطرني أفلا تعقلون (هود)<small>البزي وحده يخالف حفصًا، وقنبل يسكّن</small></div><div class="o" data-l="ابن كثير">البزي: فتح</div><div class="s" data-l="حفص">إسكان</div><div class="v" data-l="الشاهد">«وقل فطرن في هود هاديه أوصلا»</div></div>
+  </div>
+</section>
+
+<!-- ============ 2 ============ -->
+<section id="s2">
+  <h2>٢) قبل همز القطع المكسور (اثنتان وخمسون ياءً)</h2>
+  <p class="rule">القاعدة لنافع وأبي عمرو بالفتح: <q>وثنتان مع خمسين مع كسر همزة / بفتح أولى حكم سوى ما تعزّلا</q> — فابن كثير على الإسكان، ويوافق حفصًا إلا في:</p>
+  <div class="tbl">
+    <div class="row head"><div>الموضع</div><div>ابن كثير</div><div>حفص</div><div>الشاهد</div></div>
+
+    <div class="row"><div class="w" data-l="الموضع">ما أنا بباسط يدي إليك (المائدة)</div><div class="s" data-l="ابن كثير">إسكان</div><div class="o" data-l="حفص">فتح</div><div class="v" data-l="الشاهد">«وفي إخوتي ورش يدي عن أولى حمى»</div></div>
+
+    <div class="row"><div class="w" data-l="الموضع">وأمي إلهين (المائدة) · إن أجري إلا<small>ذكر ابن القاصح استثناء «تسعة مواضع» من «أجري»؛ يُراجَع تفصيلها في «الوافي»</small></div><div class="s" data-l="ابن كثير">إسكان</div><div class="o" data-l="حفص">فتح</div><div class="v" data-l="الشاهد">«وأمّي وأجري سكّنا دين صحبة»</div></div>
+
+    <div class="row"><div class="w" data-l="الموضع">دعائي إلا فرارا (نوح) · آبائي إبراهيم (يوسف)</div><div class="o" data-l="ابن كثير">فتح</div><div class="s" data-l="حفص">إسكان</div><div class="v" data-l="الشاهد">«دعائي وآبائي لكوف تجمّلا»</div></div>
+  </div>
+</section>
+
+<!-- ============ 4 ============ -->
+<section id="s4">
+  <h2>٣) قبل همز الوصل مع لام التعريف (أربع عشرة ياءً)</h2>
+  <p class="rule">ابن كثير ليس من المسكّنين فيها، فله الفتح في الأربع عشرة. وحفص يفتح منها ثلاث عشرة ويسكّن واحدة.<span class="tag">الفتح لابن كثير مستنتج من القاعدة</span></p>
+  <div class="tbl">
+    <div class="row head"><div>الموضع</div><div>ابن كثير</div><div>حفص</div><div>الشاهد</div></div>
+    <div class="row"><div class="w" data-l="الموضع">لا ينال عهدي الظالمين (البقرة)</div><div class="o" data-l="ابن كثير">فتح</div><div class="s" data-l="حفص">إسكان</div><div class="v" data-l="الشاهد">«فإسكانها فاش وعهدي في علا»</div></div>
+  </div>
+</section>
+
+<!-- ============ 5 ============ -->
+<section id="s5">
+  <h2>٤) قبل همز الوصل المنفرد (سبع ياءات)</h2>
+  <p class="rule"><q>وسبع بهمز الوصل فردا وفتحهم / أخي مع إنّي حقّه ليتني حلا</q></p>
+  <div class="tbl">
+    <div class="row head"><div>الموضع</div><div>ابن كثير</div><div>حفص</div><div>الشاهد</div></div>
+
+    <div class="row"><div class="w" data-l="الموضع">أخي اشدد به أزري (طه) · إني اصطفيتك (الأعراف)</div><div class="o" data-l="ابن كثير">فتح</div><div class="s" data-l="حفص">إسكان</div><div class="v" data-l="الشاهد">«أخي مع إنّي حقّه»</div></div>
+
+    <div class="row"><div class="w" data-l="الموضع">واصطنعتك لنفسي (طه) · ذكري اذهب (طه)</div><div class="o" data-l="ابن كثير">فتح</div><div class="s" data-l="حفص">إسكان</div><div class="v" data-l="الشاهد">«ونفسي سما ذكري سما»</div></div>
+
+    <div class="row"><div class="w" data-l="الموضع">من بعدي اسمه أحمد (الصف)</div><div class="o" data-l="ابن كثير">فتح</div><div class="s" data-l="حفص">إسكان</div><div class="v" data-l="الشاهد">«بعدي سما صفوه»</div></div>
+
+    <div class="row"><div class="w" data-l="الموضع">إن قومي اتخذوا (الفرقان)<small>البزي وحده يخالف حفصًا، وقنبل يسكّن</small></div><div class="o" data-l="ابن كثير">البزي: فتح</div><div class="s" data-l="حفص">إسكان</div><div class="v" data-l="الشاهد">«قومي الرضا حميد هدى»</div></div>
+  </div>
+</section>
+
+<!-- ============ 6 ============ -->
+<section id="s6">
+  <h2>٥) ما بعده غير الهمز (ثلاثون ياءً)</h2>
+  <p class="rule"><q>ومع غير همز في ثلاثين خلفهم</q></p>
+  <div class="tbl">
+    <div class="row head"><div>الموضع</div><div>ابن كثير</div><div>حفص</div><div>الشاهد</div></div>
+
+    <div class="row"><div class="w" data-l="الموضع">أسلمت وجهي لله (آل عمران) · وجهت وجهي للذي (الأنعام)</div><div class="s" data-l="ابن كثير">إسكان</div><div class="o" data-l="حفص">فتح</div><div class="v" data-l="الشاهد">«وعمّ علا وجهي»</div></div>
+
+    <div class="row"><div class="w" data-l="الموضع">بيتي مؤمنًا (نوح) · بيتي للطائفين (البقرة، الحج)</div><div class="s" data-l="ابن كثير">إسكان</div><div class="o" data-l="حفص">فتح</div><div class="v" data-l="الشاهد">«وبيتي بنوح عن لوى / وسواه عدّ أصلا ليحفلا»</div></div>
+
+    <div class="row"><div class="w" data-l="الموضع">أين شركائي (فصلت) · من ورائي (مريم)</div><div class="o" data-l="ابن كثير">فتح</div><div class="s" data-l="حفص">إسكان</div><div class="v" data-l="الشاهد">«ومع شركائي من وراءي دوّنوا»</div></div>
+
+    <div class="row"><div class="w" data-l="الموضع">ولي دين (الكافرون)<small>قنبل: إسكان · البزي: الفتح والإسكان</small></div><div class="o" data-l="ابن كثير">وجهان للبزي، وإسكان لقنبل</div><div class="o" data-l="حفص">فتح</div><div class="v" data-l="الشاهد">«ولي دين عن هاد بخلف له الحلا»</div></div>
+
+    <div class="row"><div class="w" data-l="الموضع">ولي نعجة (ص) · ما كان لي عليكم من سلطان · ما كان لي من علم</div><div class="s" data-l="ابن كثير">إسكان</div><div class="o" data-l="حفص">فتح</div><div class="v" data-l="الشاهد">«ولي نعجة ما كان لي اثنين مع معي / ثمان علا والظّلّة الثان عن جلا»</div></div>
+
+    <div class="row"><div class="w" data-l="الموضع">«معي» في ثمانية مواضع: الأعراف · التوبة (معي عدوًّا) · الكهف (ثلاثة) · الأنبياء · الشعراء (إن معي ربي) · القصص (معي ردءًا)<br>و«ومن معي من المؤمنين» (الشعراء)</div><div class="s" data-l="ابن كثير">إسكان</div><div class="o" data-l="حفص">فتح</div><div class="v" data-l="الشاهد">«ثمان علا والظّلّة الثان عن جلا»</div></div>
+
+    <div class="row"><div class="w" data-l="الموضع">ولي فيها مآرب أخرى (طه)</div><div class="s" data-l="ابن كثير">إسكان</div><div class="o" data-l="حفص">فتح</div><div class="v" data-l="الشاهد">«وفتح ولي فيها لورش وحفصهم»</div></div>
+  </div>
+</section>
+
+<!-- ============ notes ============ -->
+<section id="notes">
+  <h2>ملاحظات</h2>
+
+  <div class="note">
+    <h3>مواضع القسم الأول التي يسكّنها ابن كثير ويوافق فيها حفصًا</h3>
+    هذه مستثناة من قاعدة الفتح في القسم الأول، ولذلك لم تُدرج في الجداول:
+    <ul>
+      <li>أرني أنظر إليك · ولا تفتني ألا · فاتبعني أهدك · وترحمني أكن — <q>فأرني وتفتنّي اتّبعني سكونها / لكلٍّ وترحمني أكن ولقد جلا</q></li>
+      <li>ليبلوني أأشكر (النمل) · سبيلي أدعو (يوسف) — <q>ليبلوني معه سبيلي لنافع</q></li>
+      <li>ثماني ياءات: إني (الأولان في يوسف)، لي أبي، ضيفي، يسر لي، دوني أولياء، اجعل لي آية (موضعان) — <q>وعنه وللبصري ثمان تنخّلا</q></li>
+    </ul>
+    <p style="margin:10px 0 0">وفي موضعين يفتح ابن كثير ويفتح حفص معه، فلا خلاف: «معي أبدا» (التوبة) و«ومن معي أو رحمنا» (الملك) — <q>معي نفر العلا عماد</q>.</p>
+  </div>
+
+  <div class="note">
+    <h3>أبواب لا فرق فيها بين ابن كثير وحفص</h3>
+    قبل همز القطع المضموم (عشر ياءات): كلاهما يسكّن، فالفتح لنافع وحده. وكذلك ما اتفق السبعة على إسكانه: يصدقني، أنظرني، أخرتني، ذريتي، يدعونني، تدعونني. وفي بقية «ما بعده غير الهمز» (محياي، ما لي في النمل، مماتي، أرضي، صراطي، تؤمنوا لي، ليؤمنوا بي، وما لي في يس) يتفقان كذلك. وكذلك «يا عبادِ لا خوف عليكم» (الزخرف): يحذفان الياء في الحالين.
+  </div>
+
+  <div class="note">
+    <h3>تنبيه على الدقة</h3>
+    الأحكام مستخرجة من شرح ابن القاصح «سراج القارئ المبتدي وتذكار المقرئ المنتهي»، والأبيات منقولة من نص الشرح، وبعض أرقام الآيات فيه فيها تحريف فلم أُثبت الأرقام. فالمعتمد المراجعة على «الوافي في شرح الشاطبية» للشيخ عبد الفتاح القاضي وعلى متن الشاطبية مباشرة. وما وُسم «مستنتج» لم يُنصّ فيه على ابن كثير باسمه بل أُخذ من القاعدة.
+  </div>
+</section>
+
+<footer>
+  المصدر: <a href="https://shamela.ws/book/95577/130" rel="noopener">سراج القارئ المبتدي — ابن القاصح (المكتبة الشاملة)</a> · باب «مذاهبهم في ياءات الإضافة» (ج١ ص١٣٢–١٤٠).
+</footer>
+</div>
+
+<script>
+(function(){
+  var input=document.getElementById('q');
+  var rows=[].slice.call(document.querySelectorAll('.row:not(.head)'));
+  function norm(s){return s.replace(/[ً-ْٰـ]/g,'').replace(/[إأآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه');}
+  var texts=rows.map(function(r){return norm(r.textContent);});
+  input.addEventListener('input',function(){
+    var q=norm(input.value.trim());
+    rows.forEach(function(r,i){r.classList.toggle('hidden',q!==''&&texts[i].indexOf(q)===-1);});
+    document.querySelectorAll('section').forEach(function(s){
+      var tbl=s.querySelector('.tbl'); if(!tbl) return;
+      var any=tbl.querySelector('.row:not(.head):not(.hidden)');
+      s.classList.toggle('hidden',!any && q!=='');
+    });
+  });
+})();
+</script>
+</body>
+</html>
